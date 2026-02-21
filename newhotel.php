@@ -1,0 +1,136 @@
+<?php include "hoteldb.php"; ?>
+<!DOCTYPE html>
+<style>
+    body{
+        background-image: url("building2.avif");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+.formcontainer{
+    justify-self: center;
+padding-left: 50px;
+padding-right: 50px;
+padding-bottom: 50px;
+padding-top: 20px;
+border: 4px solid white;
+margin-top: 100px;
+background-color: black;
+width: 300px;
+margin-left: 80px;
+}
+h2 {
+    color: white;
+}
+label{
+    color: white;
+}
+.navbar{
+justify-content: space-between;
+display: flex;
+background-color: black;
+opacity: 80%;
+}
+li{
+    list-style: none;
+    display: inline-block;
+    margin: 2px;
+    padding: 8px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+}
+li:hover{
+    background-color: transparent;
+    cursor: pointer;
+    color: white;
+}
+.submitbutton{
+    background-color: transparent;
+    box-shadow: 1px 1px 1px 2px gold;
+    font-size: 20px;
+    align-text: center;
+    justify-self: center;
+    width: 260px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: 2px solid gold;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.submitbutton:hover{
+    background-color: gold;
+    color: black;
+}
+label{
+    font-size: 20px;
+}
+input{
+    font-size: 20px;
+}
+h2{
+    font-size: 30px;
+    color: yellow;
+}
+.h1title{
+    justify-self: center;
+    align-text: center;
+    background-color: white;
+    color: black;
+    padding: 8px;
+    border-radius: 10px;
+    margin-left: 600px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.forms{
+display: flex;
+}
+.divform{
+padding: 14px;
+}
+.a3{
+    color: black;
+}
+</style>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <nav class="navbar">
+    <ul>
+    <h1 class="h1title">Hotel Management System</h1>
+    <li><a href="hotelhomepage.php">Home</a></li>
+    <li><a href="hotelusers.php">Users</a></li>
+    <li><a href="hotels.php">Hotels</a></li>
+    <li class="hotelrooms"><a href="hotelrooms.php" class="a7">Rooms</a></li>
+    <li><a href="hotelbooking.php">Booking</a></li>
+    <li><a href="reservations.php">Reservations</a></li>
+    <li><a href="hotelabout.php">About Us</a></li>
+    <li><a href="hotelcontact.php">Contact Us</a></li>
+</ul>
+</nav>
+<div class="formcontainer">
+<h2>Add a Hotel</h2>
+
+<form method="POST" action="addhotel.php" class="forms">
+    <div class="divform">
+    <label>Hotel Name</label><br>
+    <input type="text" name="hotel_name" placeholder="Hotel Name" required><br><br>
+
+    <label>Hotel Location</label><br>
+    <input type="text" name="hotel_location" placeholder="Hotel Location" required><br><br>
+
+    <label>Hotel Class</label><br>
+    <input type="text" name="hotel_class" placeholder="Hotel Class" required><br><br>
+
+
+    <button type="submit" name="submit9" class="submitbutton">Add Hotel</button>
+        </div>
+</form>
+</div>
+</body>
+</html>
